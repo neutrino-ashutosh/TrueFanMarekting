@@ -148,3 +148,37 @@ footer .copy{margin-top:48px;padding-top:20px;border-top:1px solid #2A2B33;color
   .rail{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
   .rail-track{animation:none}
 }
+/* video carousel */
+.stage{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(64px,9vw,110px)}
+.stage::after{content:"";position:absolute;left:50%;bottom:-18%;width:150%;height:55%;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(98,88,233,.55),transparent 65%);pointer-events:none}
+.stage .wrap,.flow-wrap,.dots,.now,.alt-link,.stage .ai-note{position:relative;z-index:1}
+.stage .sub-lead{color:#C9C7E6}
+.flow-wrap{--W:min(640px,88vw);--Hmax:min(520px,72vh);margin-top:3rem;display:flex;align-items:center;justify-content:center}
+/* --fh is the card height. It follows the active video's shape (--ar = width / height). */
+.flow{--fh:min(var(--Hmax),calc(var(--W) / var(--ar)));position:relative;width:100%;height:var(--fh);perspective:1600px;transition:height .5s cubic-bezier(.2,.7,.2,1);outline-offset:8px}
+.card{position:absolute;top:50%;left:50%;height:var(--fh);width:calc(var(--fh) * var(--r));border-radius:16px;overflow:hidden;background:#241F4D;
+  transform:translate(-50%,-50%) translateX(calc(var(--x) * var(--fh))) rotateY(calc(var(--d) * -34deg)) scale(calc(1 - var(--a) * .16));
+  filter:brightness(calc(1 - var(--a) * .32));
+  transition:transform .5s cubic-bezier(.2,.7,.2,1),width .5s cubic-bezier(.2,.7,.2,1),height .5s cubic-bezier(.2,.7,.2,1),filter .5s,opacity .4s;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.card.active{filter:none}
+.card.gone{opacity:0;visibility:hidden;pointer-events:none}
+.card iframe{width:100%;height:100%;border:0;display:block}
+.card.side{border:0;cursor:pointer;color:#fff;font:inherit;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:1rem 1.1rem;background-color:#241F4D;background-image:linear-gradient(160deg,#3A3480,#17152E);background-size:cover;background-position:center}
+.card.side::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.72),transparent 60%)}
+.pc-brand{position:relative;font-family:var(--display);font-weight:800;font-size:1.25rem;line-height:1.1}
+.pc-name{position:relative;font-size:.9rem;opacity:.85}
+.pc-play{position:absolute;top:42%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:#fff}
+.pc-play::after{content:"";position:absolute;top:50%;left:50%;margin:-9px 0 0 -5px;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent var(--brand)}
+.nav{position:absolute;top:50%;transform:translateY(-50%);z-index:30;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:1.7rem;line-height:1;cursor:pointer}
+.nav:hover{background:var(--tint)}
+.nav.prev{left:clamp(8px,3vw,40px)}
+.nav.next{right:clamp(8px,3vw,40px)}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:2.2rem}
+.dots button{width:36px;height:21px;padding:8px 0;border:0;cursor:pointer;background-color:rgba(255,255,255,.3);background-clip:content-box;border-radius:6px}
+.dots button[aria-current="true"]{background-color:#fff}
+.now{text-align:center;margin-top:1rem;font-size:1.1rem}
+.now b{font-family:var(--display);font-size:1.3rem}
+.now span{color:#C9C7E6}
+.alt-link{display:block;text-align:center;margin-top:.4rem;font-size:.88rem;color:#A9A3FF}
+.stage .ai-note{text-align:center;color:#C9C7E6;margin-top:1.4rem}
+@media (prefers-reduced-motion:reduce){.card,.flow{transition:none}}

@@ -41,14 +41,22 @@ export type Video = {
   brand: string;
   celebrity: string;
   /** CSS aspect-ratio. Use "9 / 16" for a vertical video. */
-  ratio?: string;
+    ratio?: string;
+  /** Optional cover image (full https link) shown on the side cards. */
+  poster?: string;
 };
 
 export const videos: Video[] = [
+  { id: "688c775d5aebf953773426e0", brand: "TruxCargo", celebrity: "RuturajGaikwad", ratio: "9 / 16" },
+  { id: "688c775df20742b35bb5f45b", brand: "CrunchBox", celebrity: "KaranSinghGrover", ratio: "9 / 16" },
+  { id: "688c775df20742b35bb5f459", brand: "LenDenClub", celebrity: "SonaliBendre" },
   { id: "6b0d3f16787910661da065fc", brand: "Sekyo", celebrity: "Saina Nehwal" },
-  { id: "6b17d1210409cdef9b2be7f0", brand: "Gen Pro Mattress", celebrity: "Saina Nehwal" },
   { id: "6ac4d78cb6d9f3dfd1c40155", brand: "Herbs O Shrubs", celebrity: "Karan Singh Grover" },
+  { id: "6b17d1210409cdef9b2be7f0", brand: "Gen Pro Mattress", celebrity: "Saina Nehwal" },
   { id: "6ac64fb06d6d4d08c61881b0", brand: "MastiMunch", celebrity: "RaghuRam" },
+  { id: "688c775df327d6ddd0603cea", brand: "Nova Smart Home", celebrity: "BipashaBasu" },
+  { id: "688c775df327d6ddd0603ce7", brand: "Glide Ride", celebrity: "JannatZubair", ratio: "9 / 16" },
+
 ];
 
 /** Endless-loop image strips shown under the hero. Swap the src to change them. */
