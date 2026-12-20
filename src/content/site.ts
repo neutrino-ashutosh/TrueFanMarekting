@@ -5,7 +5,7 @@
 
 export const site = {
   name: "TrueFan AI",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://truefan.info",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.truefan.info",
   title: "Celebrity Video Ads for SMBs, Made with AI",
   description:
     "Premium celebrity video ads for small and medium businesses. Zero production cost, flexible scripts, legal handled, and your ad live in 7 days.",
@@ -15,7 +15,7 @@ export const site = {
     phoneHref: "tel:+917827554229",
     whatsappHref:
       "https://wa.me/917827554229?text=" +
-      encodeURIComponent("Hi, I’m interested in an AI celebrity ad for my brand."),
+      encodeURIComponent("Hi, I’m interested in TrueFan for my brand."),
     email: "ashutosh.ojha@true-fan.in",
   },
   company: {

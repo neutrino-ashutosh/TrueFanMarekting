@@ -2,6 +2,16 @@
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "truefanmarekting.vercel.app" }],
+        destination: "https://www.truefan.info/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
