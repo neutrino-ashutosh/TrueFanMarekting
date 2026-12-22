@@ -6,7 +6,7 @@ import { Savings } from "@/components/Savings";
 import { Services } from "@/components/Services";
 import { Process } from "@/components/Process";
 import { Faq } from "@/components/Faq";
-// import { Contact } from "@/components/Contact";
+import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 
 export default function Home() {
@@ -21,7 +21,7 @@ export default function Home() {
         <Services />
         <Process />
         <Faq />
-        
+        <Contact />
       </main>
       <Footer />
     </>
