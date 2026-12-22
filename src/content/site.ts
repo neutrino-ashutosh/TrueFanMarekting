@@ -11,12 +11,12 @@ export const site = {
     "Premium celebrity video ads for small and medium businesses. Zero production cost, flexible scripts, legal handled, and your ad live in 7 days.",
   contact: {
     person: "Ashutosh",
-    phoneDisplay: "+91-7827554229",
-    phoneHref: "tel:+917827554229",
+    phoneDisplay: "011-40183360",
+    phoneHref: "tel:+911140183360",
     whatsappHref:
       "https://wa.me/917827554229?text=" +
       encodeURIComponent("Hi, I’m interested in TrueFan for my brand."),
-    email: "ashutosh.ojha@true-fan.in",
+    email: "customersupport@true-fan.in",
   },
   company: {
     tagline: "Turn one video into a million conversations.",
